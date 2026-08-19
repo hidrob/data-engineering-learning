@@ -1,0 +1,32 @@
+[
+  {
+    "employee_id": 1,
+    "name": "Ahmed",
+    "department_id": 1,
+    "salary": 8000
+  },
+  {
+    "employee_id": 2,
+    "name": "Yassine",
+    "department_id": 2,
+    "salary": 10000
+  },
+  {
+    "employee_id": 3,
+    "name": "Omar",
+    "department_id": 1,
+    "salary": 7500
+  },
+  {
+    "employee_id": 4,
+    "name": "Karim",
+    "department_id": 3,
+    "salary": 12000
+  },
+  {
+    "employee_id": 5,
+    "name": "Mehdi",
+    "department_id": 2,
+    "salary": 9000
+  }
+]
